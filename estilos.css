@@ -1,0 +1,22 @@
+﻿/* Fondo verde */
+body {
+    background-color: green;
+    font-family: Arial, sans-serif;
+}
+
+/* Encabezados */
+h1 {
+    font-size: 24px;
+    color: white;
+}
+
+/* Texto del párrafo */
+p {
+    font-size: 14px;
+    color: black;
+}
+
+/* Enlaces */
+a {
+    color: brown;
+}
